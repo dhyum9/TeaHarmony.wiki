@@ -22,15 +22,15 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy-to-find button on the ```/login``` page that allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy-to-find button on the ```/login``` page that allows me to visit the site as a guest without signing up or logging in.
   * When I'm on the ```/login``` page:
     * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy-to-find log out button on the navigation bar.
+* As a logged in user, I want to log out via an easy-to-find log out button in the user menu.
   * While on any page of the site:
-    * I can log out of my account and be redirected to the home page so that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the home page so that I can easily log out and keep my information secure.
 ## 
 
 ## 1. Teas
@@ -53,18 +53,17 @@
       * User that posted the tea
       * Tea Type, Ingredients, Flavors, Availability, Caffeine Levels, Certifications
       * Additional information about the tea as how the company describes it
-      * Average TeaHarmony Score, all associated Tasting Notes, as well as total number of Tasting Notes 
+      * Average Tasting Note Score, all associated Tasting Notes, as well as total number of Tasting Notes 
 
 ### Updating Teas
 
 * As a logged in user, I want to be able to edit my posted tea by clicking an edit button associated with the tea. 
   * When I'm on the ```/teas/:id``` or ```/users/:id/tealog``` pages:
-    * I can click "Edit tea info" or "Edit" to make permanent changes to the tea that I posted.
-    * So that I can fix any errors I make while posting my tea.
+    * I can click "Edit tea info" or "Edit" to make permanent changes to the tea that I posted so that I can fix any errors I make while posting my tea.
 
 ### Deleting Teas
 
-* As a logged in user, I want to be able to delete my teas by clicking a Delete button associated with the tea.
+* As a logged in user, I want to be able to delete my teas by clicking a delete button associated with the tea.
   * When I'm on the ```/teas/:id``` or ```/users/:id/tealog``` pages:
     * I can click "Delete" to permanently delete a tea that I posted.
 * As an logged in user, I want to be prompted to confirm deleting a tea before it happens.
@@ -73,7 +72,7 @@
 
 ### Posting Tasting Notes
 
-* As a logged in user, I want to be able to post a new Tasting Note for other users to interact with, as well as to add to my Tealog.
+* As a logged in user, I want to be able to post a new Tasting Note for other users to view and interact with.
   * When I'm on the ```/teas/:id``` page for a specific tea:
     * I can submit information about the tea score, how much tea and water I used, how I brewed my tea, the flavors and scents I noticed, as well as additional notes I may have. 
 * As a logged in user, if I make a mistake while creating a Tasting Note, I want useful error messages to indicate what I'm doing wrong (a.k.a. validation).
@@ -81,7 +80,7 @@
 
 ### Viewing Tasting Notes
 
-* As a logged in or logged out user, I want to be able to view a selection of the highest rated teas.
+* As a logged in or logged out user, I want to be able to view a list of Tasting Notes that other users have written, as well as those written by me.
   * When I'm on the ```/teas/:id``` page for a specific tea:
     * I can view a grid of the most recent Tasting Notes posted by myself and/or other website users.
   * When I'm on the ```/users/:id/tearatings``` page:
@@ -90,14 +89,13 @@
 
 ### Updating Tasting Notes
 
-* As a logged in user, I want to be able to edit my Tasting Note by clicking an edit button associated with the tea. 
+* As a logged in user, I want to be able to edit my Tasting Note by clicking an edit button associated with the note. 
   * When I'm on the ```/teas/:id``` or ```/users/:id/tearatings``` pages:
-    * I can click "Edit" to make permanent changes to the Tasting Note that I posted.
-    * So that I can fix any errors I make while posting my Tasting Note.
+    * I can click "Edit" to make permanent changes to the Tasting Note that I posted so that I can fix any errors I make while posting my Tasting Note.
 
 ### Deleting Tasting Notes
 
-* As a logged in user, I want to be able to delete my Tasting Notes by clicking a Delete button associated with the note.
+* As a logged in user, I want to be able to delete my Tasting Notes by clicking a delete button associated with the note.
   * When I'm on the ```/teas/:id``` or ```/users/:id/tearatings``` pages:
     * I can click "Delete" to permanently delete a Tasting Note that I posted.
 * As an logged in user, I want to be prompted to confirm deleting a Tasting Note before it happens.
