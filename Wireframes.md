@@ -1,6 +1,6 @@
 # Home Page
 
-![Landing Page](https://github.com/dhyum9/TeaHarmony/assets/116237655/492b13bb-7712-415e-ae8f-f850d4aff8e5)
+![Home Page](https://github.com/dhyum9/TeaHarmony/assets/116237655/f630813d-c966-4eb3-bf96-2fe4d4a5a047)
 
 # Tea Form (Create/Update)
 
